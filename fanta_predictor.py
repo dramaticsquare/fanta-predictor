@@ -1213,6 +1213,130 @@ class FallbackProvider:
         return b
 
 
+# ============================================================== MERCATO SENZA UNDERSTAT (FotMob) ====
+# Il Mercato usa solo totali di stagione (minuti, xG, xA). Senza Understat li prendo da FotMob (file JSON pubblici che
+# alimentano il suo sito, non un'API ufficiale: possono cambiare o bloccare). Gol, assist, rigori e ruoli vengono dal file
+# Fantacalcio.it. Se qualcosa non torna, il Mercato resta quello precedente: meglio nessun aggiornamento che dati sbagliati.
+FOTMOB_PAGES = ["https://www.fotmob.com/leagues/55/stats/serie-a",
+                "https://www.fotmob.com/leagues/55/overview/serie-a",
+                "https://www.fotmob.com/api/leagues?id=55&ccode3=ITA"]
+_FM_URL = re.compile(r"https://data\.fotmob\.com/stats/55/season/(\d+)/([a-z0-9_]+)\.json")
+FM_HDR = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+          "Accept-Language": "en-US,en;q=0.9"}
+
+
+def _http_text(url, timeout=30):
+    with urllib.request.urlopen(urllib.request.Request(url, headers=FM_HDR), timeout=timeout) as r:
+        return r.read().decode("utf-8", "ignore")
+
+
+def fotmob_urls(get=_http_text):
+    """Cerca nelle pagine di FotMob gli indirizzi dei file statistici della Serie A (id 55) e sceglie la stagione piu' recente."""
+    found, errs = {}, []
+    for page in FOTMOB_PAGES:
+        try:
+            txt = get(page)
+        except Exception as e:  # noqa: BLE001
+            errs.append(f"{page.split('/')[-1][:28]}: {type(e).__name__} {str(e)[:50]}")
+            continue
+        txt = txt.replace("\\/", "/").replace("\\u002F", "/")
+        for sid, stat in _FM_URL.findall(txt):
+            found.setdefault(int(sid), {})[stat] = f"https://data.fotmob.com/stats/55/season/{sid}/{stat}.json"
+        if found:
+            break
+    if not found:
+        raise RuntimeError("FotMob: nessun indirizzo dei dati trovato (" + "; ".join(errs) + ")")
+    sid = max(found)
+    base = f"https://data.fotmob.com/stats/55/season/{sid}"
+    return {st: found[sid].get(st, f"{base}/{st}.json") for st in ("expected_goals", "expected_assists")}, sid
+
+
+def fotmob_stat(url, stat, get=_http_text):
+    """{id FotMob: {name, team, value, min}} da un file statistico."""
+    d = json.loads(get(url))
+    tops = d.get("TopLists") or []
+    top = next((t for t in tops if str(t.get("StatName", "")).lower() == stat), tops[0] if tops else None)
+    out = {}
+    for r in (top or {}).get("StatList") or []:
+        pid = r.get("ParticipantId")
+        try:
+            val = float(r.get("StatValue"))
+        except (TypeError, ValueError):
+            continue
+        if pid is None:
+            continue
+        out[str(pid)] = {"name": str(r.get("ParticipantName") or r.get("Name") or ""), "team": str(r.get("TeamName") or ""),
+                         "value": val, "min": float(r.get("MinutesPlayed") or 0)}
+    first = next(iter((top or {}).get("StatList") or []), None)
+    print(f"  FotMob {stat}: {len(out)} giocatori" + (f" (campi: {', '.join(sorted(first))[:150]})" if first else ""))
+    return out
+
+
+def fotmob_season_table(get=_http_text):
+    urls, sid = fotmob_urls(get)
+    print(f"FotMob: stagione id {sid}")
+    xg, xa = fotmob_stat(urls["expected_goals"], "expected_goals", get), fotmob_stat(urls["expected_assists"], "expected_assists", get)
+    if len(xg) < 100:
+        raise RuntimeError(f"FotMob: solo {len(xg)} giocatori con xG (ne servono almeno 100): formato cambiato?")
+    rows = [{"name": r["name"], "team": r["team"], "min": r["min"], "xG": r["value"], "xA": (xa.get(pid) or {}).get("value", 0.0)}
+            for pid, r in xg.items()]
+    rows += [{"name": r["name"], "team": r["team"], "min": r["min"], "xG": 0.0, "xA": r["value"]} for pid, r in xa.items() if pid not in xg]
+    return pd.DataFrame(rows), sid
+
+
+def fotmob_to_players(fm, fc):
+    """Abbina i giocatori FotMob (nome completo) a quelli del file Fantacalcio.it (nome abbreviato): ruolo, gol, assist, rigori."""
+    teams = sorted(fc.squadra_fc.astype(str).unique())
+    byteam = {t: fc[fc.squadra_fc == t] for t in teams}
+    rows, fcs, miss = [], {}, 0
+    for r in fm.itertuples():
+        t = resolve_team(r.team, teams) if r.team else None
+        cand = byteam[t] if t in byteam else fc
+        hits = [x for x in cand.itertuples() if name_ok(str(x.nome_fc), r.name)]
+        if not hits:
+            miss += 1
+            continue
+        x = max(hits, key=lambda h: h.Pv)
+        pid = f"fc{x.id_fc}"
+        if pid in fcs:
+            continue
+        rows.append({"id": pid, "player_name": r.name, "team_title": r.team or str(x.squadra_fc),
+                     "position": POS_FC.get(str(x.ruolo_fc), "M"), "time": float(r.min), "xG": float(r.xG), "xA": float(r.xA),
+                     "xGBuildup": 0.0, "yellow_cards": float(x.AmmReali), "red_cards": float(x.EspReali),
+                     "goals": float(x.Gf), "assists": float(x.AssReali), "npg": max(0.0, float(x.Gf) - float(x.Rpiu)),
+                     "npxG": max(0.0, float(r.xG) - 0.76 * float(x.Rc))})      # xG senza i rigori calciati (0,76 xG a rigore)
+        fcs[pid] = x._asdict()
+    return pd.DataFrame(rows), fcs, miss
+
+
+def run_mercato_fotmob(a, roster, season, now, get=_http_text):
+    fc, fc_name = latest_fc_stats(a.statistiche)
+    if fc is None:
+        raise RuntimeError("serve il file statistiche di Fantacalcio.it in statistiche/ (ruoli, gol, rigori)")
+    fm, sid = fotmob_season_table(get)
+    pcur, fcs, miss = fotmob_to_players(fm, fc)
+    print(f"Mercato (FotMob): {len(pcur)} giocatori abbinati al file Fantacalcio.it, {miss} non abbinati")
+    if len(pcur) < 200:
+        raise RuntimeError(f"abbinati solo {len(pcur)} giocatori (ne servono almeno 200): non aggiorno il Mercato")
+    priors = role_priors(pcur)
+    rounds = max(int(fc.groupby("squadra_fc").Pv.max().median()), 1)
+    min_minutes = min(CFG["mercato_min_minutes"], round(rounds * 90 * CFG["mercato_min_frac"]))
+    titles = sorted(set(pcur.team_title))
+    roster2 = roster.copy()
+    roster2["understat"] = None                       # i nomi alternativi di Understat qui non servono
+    report, err = market_report(pcur, priors, roster2, titles, None, None, fcs, min_minutes)
+    note = (f"Dati xG/xA da FotMob (Understat non raggiungibile), gol, assist e rigori da {fc_name} (fermo alla giornata {rounds}). "
+            "Attacco squadra e calendario non disponibili in questa modalit\u00e0.")
+    out = Path(a.out)
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "mercato.html").write_text(to_html_mercato(report, err, season, now, note), encoding="utf-8")
+    if report:
+        summary = {p["id"]: {"Fortuna": p["Fortuna"], "Rigorista": p["Rigorista"], "Affidabile": p["Affidabile"],
+                             "Minuti": p["Minuti"]} for p in report.get("_all", [])}
+        Path(a.mercato_json).write_text(json.dumps(summary), encoding="utf-8")
+    print(f"Analisi di mercato (FotMob) scritta in {out}/mercato.html")
+
+
 # ============================================================== PIPELINE ====
 def run(prov, roster, season, now, check_only=False, round_no=None, backtest=False,
         odds_events=None, calib=None, odds_note=None, inj_key=None,
@@ -1364,7 +1488,8 @@ def run(prov, roster, season, now, check_only=False, round_no=None, backtest=Fal
         ctx = team_ctx(team, opp, home, S, lg, hf, af, odds)
         pj = project(role, prof, ctx, refs[role], off.get(role, 0.0), beta)
         if is_fb:
-            m_entry, m_stato = None, "fallback"
+            m_entry = (mercato_summary or {}).get(str(hit.id)) if hit is not None else None
+            m_stato = "ok" if m_entry else "fallback"
         elif mercato_summary is None:
             m_entry, m_stato = None, "assente"
         elif hit is None:
@@ -2100,7 +2225,7 @@ def market_report(pcur, priors, roster, titles, S=None, outlook=None, fc_stats=N
     return out, None
 
 
-def to_html_mercato(report, err, season, now):
+def to_html_mercato(report, err, season, now, note=None):
     ROLE_NAME = {"D": "Difensori", "C": "Centrocampisti", "A": "Attaccanti"}
     css = ("body{font-family:system-ui,-apple-system,sans-serif;margin:0;padding:0 12px 24px;background:#fff;color:#111;max-width:760px;margin:auto}"
            "@media(prefers-color-scheme:dark){body{background:#111318;color:#eee}input,select{background:#1c1f27;color:#eee;border-color:#fff3}}"
@@ -2121,6 +2246,8 @@ def to_html_mercato(report, err, season, now):
             "<h2>Cerca un giocatore</h2>"
             "<input id=search list=plist autocomplete=off placeholder=\"Scrivi un nome, es. Hojlund...\">"
             "<datalist id=plist></datalist><div id=matches></div><div id=card></div>")
+    if note:
+        body += f"<p class=s style='color:#d97706'>{html.escape(note)}</p>"
     if err:
         body += f"<p>{html.escape(err)}</p>"
     else:
@@ -2809,7 +2936,11 @@ def main(argv=None):
         roster = load_roster(a.rosa)
         ok_, why_ = understat_alive()
         if not ok_:
-            print(f"Mercato: Understat non raggiungibile ({why_}). Lo salto e tengo il riepilogo precedente ({a.mercato_json}).")
+            print(f"Mercato: Understat non raggiungibile ({why_}): provo con i dati di FotMob.")
+            try:
+                run_mercato_fotmob(a, roster, season, n_.replace(tzinfo=None))
+            except Exception as e:  # noqa: BLE001
+                print(f"Mercato: FotMob non utilizzabile ({type(e).__name__}: {str(e)[:200]}). Tengo il riepilogo precedente ({a.mercato_json}).")
             return
         prov = UnderstatProvider(hours=CFG["cache_hours"], refresh=a.refresh)
         pcur = num(pd.DataFrame(prov.players(season)), ["time", "xG", "xA", "xGBuildup", "yellow_cards", "red_cards", "goals", "assists", "npg", "npxG"])
