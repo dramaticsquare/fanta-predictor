@@ -2,33 +2,36 @@ Giocatore,Squadra,Ruolo,Disp,Avversario,Data,xG,xA,P_gol,P_ass,CS%,Titolare%,Fan
 Hojlund,Napoli,A,True,vs Lecce,05/12,0.34,0.11,28,10,,83,7.15,7.091,6.3,7.11,6.922,1.88,0.95,gol,0.408,59,22,19,2026-12-05T19:45:00Z,,,Alta,6.1,"Pallino (1-10): senza bonus ~4.6 · con un gol (28%) ~9.1 · con un assist (10%) ~6.1.
 Voto giornalista + bonus: senza bonus ~6.0 · con un gol ~7.3 + 3 = 10.3 · con un assist ~6.7 + 1 = 7.7.
 Fortuna di stagione: non disponibile (modalità senza Understat).",,partita gia' iniziata/giocata
-Yildiz,Juventus,A,False,vs Udinese,06/12,0.22,0.09,20,8,,8,6.81,6.734,5.8,6.91,6.922,1.82,0.7,gol+quote,0.504,64,22,14,2026-12-06T17:00:00Z,,,Bassa,0.6,"Pallino (1-10): senza bonus ~4.6 · con un gol (20%) ~9.1 · con un assist (8%) ~6.1.
+Laurientè,Sassuolo,A,True,@ Venezia,07/12,0.31,0.13,27,12,,91,7.05,7.029,6.2,7.03,6.922,1.66,1.4,gol,0.114,44,24,32,2026-12-07T17:30:00Z,,,Alta,6.7,"Pallino (1-10): senza bonus ~4.6 · con un gol (27%) ~9.1 · con un assist (12%) ~6.1.
 Voto giornalista + bonus: senza bonus ~6.0 · con un gol ~7.3 + 3 = 10.3 · con un assist ~6.7 + 1 = 7.7.
-Fortuna di stagione: non disponibile (modalità senza Understat).",,
-Maldini,Cagliari,A,True,@ Fiorentina,07/12,0.29,0.08,25,8,,91,6.86,6.92,5.9,6.87,6.922,1.0,1.86,gol+quote,-0.375,20,22,58,2026-12-07T19:45:00Z,,,Alta,6.7,"Pallino (1-10): senza bonus ~4.6 · con un gol (25%) ~9.1 · con un assist (8%) ~6.1.
+Fortuna di stagione: non disponibile (modalità senza Understat).",,partita gia' iniziata/giocata
+Maldini,Cagliari,A,True,@ Fiorentina,07/12,0.32,0.09,27,9,,91,7.04,7.033,6.2,7.03,6.922,1.12,1.02,gol+quote,0.051,38,30,33,2026-12-07T19:48:00Z,,,Alta,6.7,"Pallino (1-10): senza bonus ~4.6 · con un gol (27%) ~9.1 · con un assist (9%) ~6.1.
 Voto giornalista + bonus: senza bonus ~6.0 · con un gol ~7.3 + 3 = 10.3 · con un assist ~6.7 + 1 = 7.7.
-Fortuna di stagione: non disponibile (modalità senza Understat).",,
-Pulisic,Milan,C,True,vs Parma,06/12,0.28,0.12,25,12,,68,6.99,6.892,6.8,6.83,6.474,2.36,0.68,gol+quote,0.66,75,16,9,2026-12-06T19:45:00Z,,,Media,5.0,"Pallino (1-10): senza bonus ~5.2 · con un gol (25%) ~9.7 · con un assist (12%) ~6.7.
+Fortuna di stagione: non disponibile (modalità senza Understat).",,partita gia' iniziata/giocata
+Yildiz,Juventus,A,False,vs Udinese,06/12,0.25,0.1,22,9,,8,6.88,6.812,5.9,6.92,6.922,2.01,0.91,gol,0.467,63,21,16,2026-12-06T17:00:00Z,,,Bassa,0.6,"Pallino (1-10): senza bonus ~4.6 · con un gol (22%) ~9.1 · con un assist (9%) ~6.1.
 Voto giornalista + bonus: senza bonus ~6.0 · con un gol ~7.3 + 3 = 10.3 · con un assist ~6.7 + 1 = 7.7.
-Fortuna di stagione: non disponibile (modalità senza Understat).",,
-Laurientè,Sassuolo,A,True,@ Venezia,07/12,0.23,0.09,21,9,,91,6.72,6.743,5.7,6.74,6.922,1.22,1.54,gol+quote,-0.145,30,25,45,2026-12-07T17:30:00Z,,,Alta,6.7,"Pallino (1-10): senza bonus ~4.6 · con un gol (21%) ~9.1 · con un assist (9%) ~6.1.
+Fortuna di stagione: non disponibile (modalità senza Understat).",,partita gia' iniziata/giocata
+Pulisic,Milan,C,True,vs Parma,06/12,0.27,0.12,23,11,,68,6.92,6.834,6.7,6.78,6.474,2.22,0.85,gol,0.554,68,19,13,2026-12-06T19:45:00Z,,,Media,5.0,"Pallino (1-10): senza bonus ~5.2 · con un gol (23%) ~9.7 · con un assist (11%) ~6.7.
 Voto giornalista + bonus: senza bonus ~6.0 · con un gol ~7.3 + 3 = 10.3 · con un assist ~6.7 + 1 = 7.7.
-Fortuna di stagione: non disponibile (modalità senza Understat).",,
+Fortuna di stagione: non disponibile (modalità senza Understat).",,partita gia' iniziata/giocata
 Stulic,Lecce,A,True,@ Napoli,05/12,0.18,0.07,16,7,,61,6.52,6.581,5.4,6.68,6.922,0.95,1.88,gol,-0.408,19,22,59,2026-12-05T19:45:00Z,,,Media,4.4,"Pallino (1-10): senza bonus ~4.6 · con un gol (16%) ~9.1 · con un assist (7%) ~6.1.
 Voto giornalista + bonus: senza bonus ~6.0 · con un gol ~7.3 + 3 = 10.3 · con un assist ~6.7 + 1 = 7.7.
 Fortuna di stagione: non disponibile (modalità senza Understat).",,partita gia' iniziata/giocata
 Ramon,Como,D,True,@ Monza,05/12,0.15,0.06,14,6,33.0,91,6.66,6.607,6.6,6.63,6.257,2.0,1.1,gol,0.38,58,21,20,2026-12-05T14:00:00Z,,,Alta,6.7,"Pallino (1-10): senza bonus ~5.8 · con un gol (14%) ~10.0 · con un assist (6%) ~7.3.
 Voto giornalista + bonus: senza bonus ~6.0 · con un gol ~7.3 + 3 = 10.3 · con un assist ~6.7 + 1 = 7.7.
 Fortuna di stagione: non disponibile (modalità senza Understat).",,partita gia' iniziata/giocata
-Alajbegovic,Juventus,C,True,vs Udinese,06/12,0.14,0.12,13,11,,76,6.57,6.493,6.1,6.55,6.474,1.82,0.7,gol+quote,0.504,64,22,14,2026-12-06T17:00:00Z,,,Media,5.6,"Pallino (1-10): senza bonus ~5.2 · con un gol (13%) ~9.7 · con un assist (11%) ~6.7.
+Alajbegovic,Juventus,C,True,vs Udinese,06/12,0.16,0.13,15,12,,76,6.62,6.549,6.2,6.58,6.474,2.01,0.91,gol,0.467,63,21,16,2026-12-06T17:00:00Z,,,Media,5.6,"Pallino (1-10): senza bonus ~5.2 · con un gol (15%) ~9.7 · con un assist (12%) ~6.7.
 Voto giornalista + bonus: senza bonus ~6.0 · con un gol ~7.3 + 3 = 10.3 · con un assist ~6.7 + 1 = 7.7.
-Fortuna di stagione: non disponibile (modalità senza Understat).",,
+Fortuna di stagione: non disponibile (modalità senza Understat).",,partita gia' iniziata/giocata
+Conceicao,Juventus,C,True,vs Udinese,06/12,0.16,0.13,15,12,,53,6.62,6.545,6.2,6.55,6.474,2.01,0.91,gol,0.467,63,21,16,2026-12-06T17:00:00Z,,,Media,3.9,"Pallino (1-10): senza bonus ~5.2 · con un gol (15%) ~9.7 · con un assist (12%) ~6.7.
+Voto giornalista + bonus: senza bonus ~6.0 · con un gol ~7.3 + 3 = 10.3 · con un assist ~6.7 + 1 = 7.7.
+Fortuna di stagione: non disponibile (modalità senza Understat).",,partita gia' iniziata/giocata
 Lobotka,Napoli,C,True,vs Lecce,05/12,0.15,0.09,14,9,,61,6.58,6.52,6.2,6.54,6.474,1.88,0.95,gol,0.408,59,22,19,2026-12-05T19:45:00Z,,,Media,4.4,"Pallino (1-10): senza bonus ~5.2 · con un gol (14%) ~9.7 · con un assist (9%) ~6.7.
 Voto giornalista + bonus: senza bonus ~6.0 · con un gol ~7.3 + 3 = 10.3 · con un assist ~6.7 + 1 = 7.7.
 Fortuna di stagione: non disponibile (modalità senza Understat).",,partita gia' iniziata/giocata
-Conceicao,Juventus,C,True,vs Udinese,06/12,0.14,0.12,13,11,,53,6.56,6.489,6.1,6.52,6.474,1.82,0.7,gol+quote,0.504,64,22,14,2026-12-06T17:00:00Z,,,Media,3.9,"Pallino (1-10): senza bonus ~5.2 · con un gol (13%) ~9.7 · con un assist (11%) ~6.7.
+De Ketelaere,Atalanta,A,True,@ Lazio,06/12,0.18,0.08,16,8,,91,6.5,6.575,5.4,6.54,6.922,1.11,2.43,gol,-0.507,16,18,66,2026-12-06T14:00:00Z,,,Alta,6.7,"Pallino (1-10): senza bonus ~4.6 · con un gol (16%) ~9.1 · con un assist (8%) ~6.1.
 Voto giornalista + bonus: senza bonus ~6.0 · con un gol ~7.3 + 3 = 10.3 · con un assist ~6.7 + 1 = 7.7.
-Fortuna di stagione: non disponibile (modalità senza Understat).",,
+Fortuna di stagione: non disponibile (modalità senza Understat).",,partita gia' iniziata/giocata
 Liberali,Como,C,True,@ Monza,05/12,0.15,0.09,14,9,,38,6.57,6.514,6.1,6.51,6.474,2.0,1.1,gol,0.38,58,21,20,2026-12-05T14:00:00Z,,,Media,2.8,"Pallino (1-10): senza bonus ~5.2 · con un gol (14%) ~9.7 · con un assist (9%) ~6.7.
 Voto giornalista + bonus: senza bonus ~6.0 · con un gol ~7.3 + 3 = 10.3 · con un assist ~6.7 + 1 = 7.7.
 Fortuna di stagione: non disponibile (modalità senza Understat).",,partita gia' iniziata/giocata
@@ -41,36 +44,33 @@ Fortuna di stagione: non disponibile (modalità senza Understat).",,partita gia'
 Orsolini,Bologna,C,False,vs AS Roma,04/12,0.11,0.06,11,5,,45,6.29,6.354,5.7,6.39,6.474,1.03,2.15,gol,-0.456,17,20,63,2026-12-04T19:45:00Z,,,Media,3.3,"Pallino (1-10): senza bonus ~5.2 · con un gol (11%) ~9.7 · con un assist (5%) ~6.7.
 Voto giornalista + bonus: senza bonus ~6.0 · con un gol ~7.3 + 3 = 10.3 · con un assist ~6.7 + 1 = 7.7.
 Fortuna di stagione: non disponibile (modalità senza Understat).",,partita gia' iniziata/giocata
-Lucumì,Juventus,D,True,vs Udinese,06/12,0.04,0.06,4,6,50.0,76,6.39,6.316,6.2,6.36,6.257,1.82,0.7,gol+quote,0.504,64,22,14,2026-12-06T17:00:00Z,,,Media,5.6,"Pallino (1-10): senza bonus ~5.8 · con un gol (4%) ~10.0 · con un assist (6%) ~7.3.
+Lucumì,Juventus,D,True,vs Udinese,06/12,0.05,0.06,5,6,40.0,76,6.36,6.288,6.2,6.33,6.257,2.01,0.91,gol,0.467,63,21,16,2026-12-06T17:00:00Z,,,Media,5.6,"Pallino (1-10): senza bonus ~5.7 · con un gol (5%) ~10.0 · con un assist (6%) ~7.2.
 Voto giornalista + bonus: senza bonus ~6.0 · con un gol ~7.3 + 3 = 10.3 · con un assist ~6.7 + 1 = 7.7.
-Fortuna di stagione: non disponibile (modalità senza Understat).",,
+Fortuna di stagione: non disponibile (modalità senza Understat).",,partita gia' iniziata/giocata
 Mancini,Roma,D,True,@ Bologna,04/12,0.03,0.07,3,7,36.0,68,6.37,6.297,6.2,6.33,6.257,2.15,1.03,gol,0.456,63,20,17,2026-12-04T19:45:00Z,,,Media,5.0,"Pallino (1-10): senza bonus ~5.8 · con un gol (3%) ~10.0 · con un assist (7%) ~7.3.
 Voto giornalista + bonus: senza bonus ~6.0 · con un gol ~7.3 + 3 = 10.3 · con un assist ~6.7 + 1 = 7.7.
 Fortuna di stagione: non disponibile (modalità senza Understat).",,partita gia' iniziata/giocata
-Gabbia,Milan,D,True,vs Parma,06/12,0.04,0.06,4,6,51.0,15,6.49,6.391,6.3,6.29,6.257,2.36,0.68,gol+quote,0.66,75,16,9,2026-12-06T19:45:00Z,,,Bassa,1.1,"Pallino (1-10): senza bonus ~5.9 · con un gol (4%) ~10.0 · con un assist (6%) ~7.4.
+Bernabè,Parma,C,True,@ AC Milan,06/12,0.08,0.06,8,6,,53,6.19,6.269,5.6,6.32,6.474,0.85,2.22,gol,-0.554,13,19,68,2026-12-06T19:45:00Z,,,Media,3.9,"Pallino (1-10): senza bonus ~5.2 · con un gol (8%) ~9.7 · con un assist (6%) ~6.7.
 Voto giornalista + bonus: senza bonus ~6.0 · con un gol ~7.3 + 3 = 10.3 · con un assist ~6.7 + 1 = 7.7.
-Fortuna di stagione: non disponibile (modalità senza Understat).",,
+Fortuna di stagione: non disponibile (modalità senza Understat).",,partita gia' iniziata/giocata
 Badiashile,Napoli,D,True,vs Lecce,05/12,0.05,0.06,4,6,39.0,30,6.37,6.313,6.2,6.29,6.257,1.88,0.95,gol,0.408,59,22,19,2026-12-05T19:45:00Z,,,Media,2.2,"Pallino (1-10): senza bonus ~5.8 · con un gol (4%) ~10.0 · con un assist (6%) ~7.3.
 Voto giornalista + bonus: senza bonus ~6.0 · con un gol ~7.3 + 3 = 10.3 · con un assist ~6.7 + 1 = 7.7.
 Fortuna di stagione: non disponibile (modalità senza Understat).",,partita gia' iniziata/giocata
-Bernabè,Parma,C,True,@ AC Milan,06/12,0.06,0.05,6,5,,53,6.11,6.207,5.5,6.28,6.474,0.68,2.36,gol+quote,-0.66,9,16,75,2026-12-06T19:45:00Z,,,Media,3.9,"Pallino (1-10): senza bonus ~5.2 · con un gol (6%) ~9.7 · con un assist (5%) ~6.7.
+Gabbia,Milan,D,True,vs Parma,06/12,0.04,0.06,4,6,43.0,15,6.42,6.339,6.2,6.28,6.257,2.22,0.85,gol,0.554,68,19,13,2026-12-06T19:45:00Z,,,Bassa,1.1,"Pallino (1-10): senza bonus ~5.9 · con un gol (4%) ~10.0 · con un assist (6%) ~7.4.
 Voto giornalista + bonus: senza bonus ~6.0 · con un gol ~7.3 + 3 = 10.3 · con un assist ~6.7 + 1 = 7.7.
-Fortuna di stagione: non disponibile (modalità senza Understat).",,
+Fortuna di stagione: non disponibile (modalità senza Understat).",,partita gia' iniziata/giocata
 Miranda J.,Bologna,D,True,vs AS Roma,04/12,0.03,0.14,3,13,12.0,76,6.14,6.21,5.8,6.17,6.257,1.03,2.15,gol,-0.456,17,20,63,2026-12-04T19:45:00Z,,,Media,5.6,"Pallino (1-10): senza bonus ~5.6 · con un assist (13%) ~7.1.
 Voto giornalista + bonus: senza bonus ~6.0 · con un assist ~6.7 + 1 = 7.7.
 Fortuna di stagione: non disponibile (modalità senza Understat).",,partita gia' iniziata/giocata
-Diego Carlos,Parma,D,True,@ AC Milan,06/12,0.02,0.03,2,3,9.0,45,5.98,6.079,5.6,6.13,6.257,0.68,2.36,gol+quote,-0.66,9,16,75,2026-12-06T19:45:00Z,,,Media,3.3,"Pallino (1-10): senza bonus ~5.6 · con un assist (3%) ~7.1.
-Voto giornalista + bonus: senza bonus ~6.0 · con un assist ~6.7 + 1 = 7.7.
-Fortuna di stagione: non disponibile (modalità senza Understat).",,
-De Ketelaere,Atalanta,A,True,@ Lazio,06/12,0.02,0.01,2,1,,91,6.01,6.012,4.6,6.09,6.922,0.1,0.1,gol+quote,0.0,9,83,9,2026-12-06T14:00:00Z,,,Alta,6.7,"Pallino (1-10): senza bonus ~4.6.
-Voto giornalista + bonus: senza bonus ~6.0.
+Diego Carlos,Parma,D,True,@ AC Milan,06/12,0.03,0.04,3,4,11.0,45,6.03,6.113,5.7,6.15,6.257,0.85,2.22,gol,-0.554,13,19,68,2026-12-06T19:45:00Z,,,Media,3.3,"Pallino (1-10): senza bonus ~5.6 · con un gol (3%) ~10.0 · con un assist (4%) ~7.1.
+Voto giornalista + bonus: senza bonus ~6.0 · con un gol ~7.3 + 3 = 10.3 · con un assist ~6.7 + 1 = 7.7.
 Fortuna di stagione: non disponibile (modalità senza Understat).",,partita gia' iniziata/giocata
-Maignan,Milan,P,True,vs Parma,06/12,0.0,0.0,0,0,51.0,100,5.67,5.574,7.6,5.67,4.586,2.36,0.68,gol+quote,0.66,75,16,9,2026-12-06T19:45:00Z,,,Alta,6.7,"Pallino (1-10): senza bonus ~7.5.
+Maignan,Milan,P,True,vs Parma,06/12,0.0,0.0,0,0,43.0,100,5.44,5.36,7.3,5.44,4.586,2.22,0.85,gol,0.554,68,19,13,2026-12-06T19:45:00Z,,,Alta,6.7,"Pallino (1-10): senza bonus ~7.2.
 Voto giornalista + bonus: senza bonus ~6.0.
-Fortuna di stagione: non calcolata per i portieri.",,
-Torriani,Milan,P,True,vs Parma,06/12,0.0,0.0,0,0,51.0,0,5.67,5.574,7.6,4.59,4.586,2.36,0.68,gol+quote,0.66,75,16,9,2026-12-06T19:45:00Z,,,Bassa,0.0,"Pallino (1-10): senza bonus ~7.5.
+Fortuna di stagione: non calcolata per i portieri.",,partita gia' iniziata/giocata
+Torriani,Milan,P,True,vs Parma,06/12,0.0,0.0,0,0,43.0,0,5.44,5.361,7.3,4.59,4.586,2.22,0.85,gol,0.554,68,19,13,2026-12-06T19:45:00Z,,,Bassa,0.0,"Pallino (1-10): senza bonus ~7.2.
 Voto giornalista + bonus: senza bonus ~6.0.
-Fortuna di stagione: non calcolata per i portieri.",,nessuna presenza in stagione
+Fortuna di stagione: non calcolata per i portieri.",,nessuna presenza in stagione - partita gia' iniziata/giocata
 Falcone,Lecce,P,True,@ Napoli,05/12,0.0,0.0,0,0,15.0,100,4.11,4.172,5.3,4.11,4.586,0.95,1.88,gol,-0.408,19,22,59,2026-12-05T19:45:00Z,,,Alta,6.7,"Pallino (1-10): senza bonus ~5.4.
 Voto giornalista + bonus: senza bonus ~6.0.
 Fortuna di stagione: non calcolata per i portieri.",,partita gia' iniziata/giocata
