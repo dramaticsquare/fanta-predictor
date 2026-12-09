@@ -1,0 +1,26 @@
+Giocatore,Ruolo,Squadra,Avversario,FV_raw,Fantavoto,Titolare%,EV,Disp,Res
+Maignan,P,Milan,@ Napoli,4.633,4.62,100,4.62,True,-0.101
+Falcone,P,Lecce,vs Sassuolo,4.723,4.72,100,4.72,True,0.009
+Torriani,P,Milan,@ Napoli,4.633,4.62,0,4.59,True,-0.101
+Mancini,D,Roma,@ Lazio,6.223,6.25,68,6.25,True,0.183
+Ramon,D,Como,vs Bologna,6.618,6.68,91,6.64,True,0.433
+Lucumì,D,Juventus,vs Monza,6.318,6.4,76,6.36,True,0.54
+Wesley,D,Roma,@ Lazio,6.321,6.35,76,6.33,True,0.183
+Miranda J.,D,Bologna,@ Como,6.201,6.14,76,6.17,True,-0.433
+Diego Carlos,D,Parma,vs Fiorentina,6.147,6.08,45,6.18,True,-0.421
+Badiashile,D,Napoli,vs AC Milan,6.218,6.23,30,6.25,True,0.101
+Gabbia,D,Milan,@ Napoli,6.162,6.15,15,6.24,True,-0.101
+Conceicao,C,Juventus,vs Monza,6.58,6.66,53,6.57,True,0.54
+Alajbegovic,C,Juventus,vs Monza,6.584,6.66,76,6.62,True,0.54
+Cristante,C,Roma,@ Lazio,6.25,6.28,76,6.33,True,0.183
+Lobotka,C,Napoli,vs AC Milan,6.402,6.42,61,6.44,True,0.101
+Pulisic,C,Milan,@ Napoli,6.437,6.42,68,6.44,True,-0.101
+Liberali,C,Como,vs Bologna,6.49,6.56,38,6.5,True,0.433
+Bernabè,C,Parma,vs Fiorentina,6.307,6.24,53,6.35,True,-0.421
+Orsolini,C,Bologna,@ Como,6.311,6.25,45,6.37,False,-0.433
+Laurientè,A,Sassuolo,@ Lecce,6.846,6.84,91,6.85,True,-0.009
+Hojlund,A,Napoli,vs AC Milan,6.855,6.87,83,6.88,True,0.101
+De Ketelaere,A,Atalanta,vs Genoa,6.951,6.99,91,6.99,True,0.29
+Maldini,A,Cagliari,vs Venezia,7.202,7.2,91,7.18,True,0.019
+Stulic,A,Lecce,vs Sassuolo,6.871,6.87,61,6.89,True,0.009
+Yildiz,A,Juventus,vs Monza,6.859,6.94,8,6.92,False,0.54
