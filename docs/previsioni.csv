@@ -1,13 +1,4 @@
 Giocatore,Squadra,Ruolo,Disp,Avversario,Data,xG,xA,P_gol,P_ass,CS%,Titolare%,Fantavoto,FV_raw,Voto,EV,Rif,GolSq,GolOpp,Fonte,Res,P_V,P_N,P_S,KO,Trend,TrendTxt,Affidabilita,Eff90,SpiegaVoto,MFortuna,Nota
-Maldini,Cagliari,A,True,vs Venezia,12/12,0.38,0.11,32,10,,91,7.26,7.231,6.5,7.23,6.922,1.33,0.91,gol,0.209,46,28,26,2026-12-12T14:00:00Z,,,Alta,6.7,"Pallino (1-10): senza bonus ~4.6 · con un gol (32%) ~9.1 · con un assist (10%) ~6.1.
-Voto giornalista + bonus: senza bonus ~6.0 · con un gol ~7.3 + 3 = 10.3 · con un assist ~6.7 + 1 = 7.7.
-Fortuna di stagione: non disponibile (modalità senza Understat).",,partita gia' iniziata/giocata
-Laurientè,Sassuolo,A,True,@ Lecce,12/12,0.31,0.13,27,12,,91,7.03,7.029,6.2,7.02,6.922,1.66,1.64,gol,0.008,39,23,38,2026-12-12T17:00:00Z,,,Alta,6.7,"Pallino (1-10): senza bonus ~4.6 · con un gol (27%) ~9.1 · con un assist (12%) ~6.1.
-Voto giornalista + bonus: senza bonus ~6.0 · con un gol ~7.3 + 3 = 10.3 · con un assist ~6.7 + 1 = 7.7.
-Fortuna di stagione: non disponibile (modalità senza Understat).",,partita gia' iniziata/giocata
-Stulic,Lecce,A,True,vs Sassuolo,12/12,0.31,0.12,27,11,,61,7.03,7.027,6.2,6.98,6.922,1.64,1.66,gol,-0.008,38,23,39,2026-12-12T17:00:00Z,,,Media,4.4,"Pallino (1-10): senza bonus ~4.6 · con un gol (27%) ~9.1 · con un assist (11%) ~6.1.
-Voto giornalista + bonus: senza bonus ~6.0 · con un gol ~7.3 + 3 = 10.3 · con un assist ~6.7 + 1 = 7.7.
-Fortuna di stagione: non disponibile (modalità senza Understat).",,partita gia' iniziata/giocata
 Yildiz,Juventus,A,False,vs Monza,14/12,0.24,0.09,21,9,,8,6.83,6.788,5.9,6.92,6.922,1.95,1.2,gol,0.314,55,22,23,2026-12-14T19:45:00Z,,,Bassa,0.6,"Pallino (1-10): senza bonus ~4.6 · con un gol (21%) ~9.1 · con un assist (9%) ~6.1.
 Voto giornalista + bonus: senza bonus ~6.0 · con un gol ~7.3 + 3 = 10.3 · con un assist ~6.7 + 1 = 7.7.
 Fortuna di stagione: non disponibile (modalità senza Understat).",,partita gia' iniziata/giocata
@@ -71,6 +62,3 @@ Fortuna di stagione: non calcolata per i portieri.",,partita gia' iniziata/gioca
 Torriani,Milan,P,True,@ Napoli,13/12,0.0,0.0,0,0,28.0,0,4.88,4.86,6.4,4.59,4.586,1.64,1.28,gol,0.161,46,24,30,2026-12-13T19:45:00Z,,,Bassa,0.0,"Pallino (1-10): senza bonus ~6.4.
 Voto giornalista + bonus: senza bonus ~6.0.
 Fortuna di stagione: non calcolata per i portieri.",,nessuna presenza in stagione - partita gia' iniziata/giocata
-Falcone,Lecce,P,True,vs Sassuolo,12/12,0.0,0.0,0,0,19.0,100,4.41,4.409,5.7,4.41,4.586,1.64,1.66,gol,-0.008,38,23,39,2026-12-12T17:00:00Z,,,Alta,6.7,"Pallino (1-10): senza bonus ~5.7.
-Voto giornalista + bonus: senza bonus ~6.0.
-Fortuna di stagione: non calcolata per i portieri.",,partita gia' iniziata/giocata
