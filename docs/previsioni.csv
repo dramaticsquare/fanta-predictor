@@ -1,5 +1,5 @@
 Giocatore,Squadra,Ruolo,Disp,Avversario,Data,xG,xA,P_gol,P_ass,CS%,Titolare%,Fantavoto,FV_raw,Voto,EV,Rif,GolSq,GolOpp,Fonte,Res,P_V,P_N,P_S,KO,Trend,TrendTxt,Affidabilita,Eff90,SpiegaVoto,MFortuna,Nota
-Hojlund,Napoli,A,True,@ Parma,03/01,0.38,0.12,32,12,,83,7.34,7.257,6.6,7.27,6.922,2.16,0.84,gol+quote,0.543,68,19,13,2027-01-03T17:00:00Z,,,Alta,6.1,"Pallino (1-10): senza bonus ~4.6 · con un gol (32%) ~9.1 · con un assist (12%) ~6.1.
+Hojlund,Napoli,A,True,@ Parma,03/01,0.39,0.12,32,12,,83,7.35,7.269,6.6,7.28,6.922,2.18,0.84,gol+quote,0.549,68,19,13,2027-01-03T17:00:00Z,,,Alta,6.1,"Pallino (1-10): senza bonus ~4.6 · con un gol (32%) ~9.1 · con un assist (12%) ~6.1.
 Voto giornalista + bonus: senza bonus ~6.0 · con un gol ~7.3 + 3 = 10.3 · con un assist ~6.7 + 1 = 7.7.
 Fortuna di stagione: non disponibile (modalità senza Understat).",,
 Maldini,Cagliari,A,True,vs Genoa,02/01,0.31,0.09,27,9,,91,7.02,7.014,6.1,7.01,6.922,1.1,1.08,gol+quote,0.01,36,29,35,2027-01-02T11:30:00Z,,,Alta,6.7,"Pallino (1-10): senza bonus ~4.6 · con un gol (27%) ~9.1 · con un assist (9%) ~6.1.
@@ -14,25 +14,25 @@ Fortuna di stagione: non disponibile (modalità senza Understat).",,
 Ramon,Como,D,True,vs Lecce,03/01,0.18,0.08,17,7,44.0,91,6.88,6.781,6.9,6.82,6.257,2.48,0.82,gol+quote,0.633,74,16,10,2027-01-03T14:00:00Z,,,Alta,6.7,"Pallino (1-10): senza bonus ~5.8 · con un gol (17%) ~10.0 · con un assist (7%) ~7.3.
 Voto giornalista + bonus: senza bonus ~6.0 · con un gol ~7.3 + 3 = 10.3 · con un assist ~6.7 + 1 = 7.7.
 Fortuna di stagione: non disponibile (modalità senza Understat).",,
-Pulisic,Milan,C,True,@ Monza,02/01,0.22,0.09,19,9,,68,6.71,6.661,6.4,6.64,6.474,1.8,1.02,gol+quote,0.344,56,23,21,2027-01-02T19:45:00Z,,,Media,5.0,"Pallino (1-10): senza bonus ~5.2 · con un gol (19%) ~9.7 · con un assist (9%) ~6.7.
+Pulisic,Milan,C,True,@ Monza,02/01,0.21,0.09,19,9,,68,6.7,6.652,6.3,6.63,6.474,1.78,1.0,gol+quote,0.346,56,23,21,2027-01-02T19:45:00Z,,,Media,5.0,"Pallino (1-10): senza bonus ~5.2 · con un gol (19%) ~9.7 · con un assist (9%) ~6.7.
+Voto giornalista + bonus: senza bonus ~6.0 · con un gol ~7.3 + 3 = 10.3 · con un assist ~6.7 + 1 = 7.7.
+Fortuna di stagione: non disponibile (modalità senza Understat).",,
+Lobotka,Napoli,C,True,@ Parma,03/01,0.18,0.11,16,10,,61,6.69,6.609,6.3,6.61,6.474,2.18,0.84,gol+quote,0.549,68,19,13,2027-01-03T17:00:00Z,,,Media,4.4,"Pallino (1-10): senza bonus ~5.2 · con un gol (16%) ~9.7 · con un assist (10%) ~6.7.
 Voto giornalista + bonus: senza bonus ~6.0 · con un gol ~7.3 + 3 = 10.3 · con un assist ~6.7 + 1 = 7.7.
 Fortuna di stagione: non disponibile (modalità senza Understat).",,
 Stulic,Lecce,A,True,@ Como,03/01,0.15,0.06,14,6,,61,6.41,6.501,5.2,6.61,6.922,0.82,2.48,gol+quote,-0.633,10,16,74,2027-01-03T14:00:00Z,,,Media,4.4,"Pallino (1-10): senza bonus ~4.6 · con un gol (14%) ~9.1 · con un assist (6%) ~6.1.
 Voto giornalista + bonus: senza bonus ~6.0 · con un gol ~7.3 + 3 = 10.3 · con un assist ~6.7 + 1 = 7.7.
 Fortuna di stagione: non disponibile (modalità senza Understat).",,
-Lobotka,Napoli,C,True,@ Parma,03/01,0.18,0.11,16,10,,61,6.68,6.603,6.3,6.6,6.474,2.16,0.84,gol+quote,0.543,68,19,13,2027-01-03T17:00:00Z,,,Media,4.4,"Pallino (1-10): senza bonus ~5.2 · con un gol (16%) ~9.7 · con un assist (10%) ~6.7.
-Voto giornalista + bonus: senza bonus ~6.0 · con un gol ~7.3 + 3 = 10.3 · con un assist ~6.7 + 1 = 7.7.
-Fortuna di stagione: non disponibile (modalità senza Understat).",,
 Liberali,Como,C,True,vs Lecce,03/01,0.19,0.11,17,11,,38,6.74,6.645,6.4,6.57,6.474,2.48,0.82,gol+quote,0.633,74,16,10,2027-01-03T14:00:00Z,,,Media,2.8,"Pallino (1-10): senza bonus ~5.2 · con un gol (17%) ~9.7 · con un assist (11%) ~6.7.
 Voto giornalista + bonus: senza bonus ~6.0 · con un gol ~7.3 + 3 = 10.3 · con un assist ~6.7 + 1 = 7.7.
 Fortuna di stagione: non disponibile (modalità senza Understat).",,
-Cristante,Roma,C,True,vs Frosinone,02/01,0.14,0.11,13,11,,76,6.52,6.448,6.1,6.51,6.474,2.74,1.32,gol+quote,0.511,67,16,16,2027-01-02T17:00:00Z,,,Media,5.6,"Pallino (1-10): senza bonus ~5.2 · con un gol (13%) ~9.7 · con un assist (11%) ~6.7.
+Cristante,Roma,C,True,vs Frosinone,02/01,0.14,0.12,13,11,,76,6.53,6.452,6.1,6.51,6.474,2.76,1.36,gol+quote,0.501,67,16,17,2027-01-02T17:00:00Z,,,Media,5.6,"Pallino (1-10): senza bonus ~5.2 · con un gol (13%) ~9.7 · con un assist (11%) ~6.7.
 Voto giornalista + bonus: senza bonus ~6.0 · con un gol ~7.3 + 3 = 10.3 · con un assist ~6.7 + 1 = 7.7.
 Fortuna di stagione: non disponibile (modalità senza Understat).",,
 Laurientè,Sassuolo,A,True,@ Inter Milan,03/01,0.17,0.07,16,7,,91,6.43,6.537,5.3,6.48,6.922,0.9,2.86,gol+quote,-0.686,9,13,78,2027-01-03T11:30:00Z,,,Alta,6.7,"Pallino (1-10): senza bonus ~4.6 · con un gol (16%) ~9.1 · con un assist (7%) ~6.1.
 Voto giornalista + bonus: senza bonus ~6.0 · con un gol ~7.3 + 3 = 10.3 · con un assist ~6.7 + 1 = 7.7.
 Fortuna di stagione: non disponibile (modalità senza Understat).",,
-Wesley,Roma,D,True,vs Frosinone,02/01,0.04,0.24,4,22,27.0,76,6.53,6.454,6.4,6.46,6.257,2.74,1.32,gol+quote,0.511,67,16,16,2027-01-02T17:00:00Z,,,Media,5.6,"Pallino (1-10): senza bonus ~5.7 · con un gol (4%) ~10.0 · con un assist (22%) ~7.2.
+Wesley,Roma,D,True,vs Frosinone,02/01,0.04,0.24,4,22,26.0,76,6.53,6.452,6.4,6.46,6.257,2.76,1.36,gol+quote,0.501,67,16,17,2027-01-02T17:00:00Z,,,Media,5.6,"Pallino (1-10): senza bonus ~5.7 · con un gol (4%) ~10.0 · con un assist (22%) ~7.2.
 Voto giornalista + bonus: senza bonus ~6.0 · con un gol ~7.3 + 3 = 10.3 · con un assist ~6.7 + 1 = 7.7.
 Fortuna di stagione: non disponibile (modalità senza Understat).",,
 Conceicao,Juventus,C,True,@ Bologna,03/01,0.11,0.09,10,9,,53,6.39,6.362,5.9,6.43,6.474,1.4,1.0,gol+quote,0.193,46,27,27,2027-01-03T19:45:00Z,,,Media,3.9,"Pallino (1-10): senza bonus ~5.2 · con un gol (10%) ~9.7 · con un assist (9%) ~6.7.
@@ -44,16 +44,16 @@ Fortuna di stagione: non disponibile (modalità senza Understat).",,
 Orsolini,Bologna,C,False,vs Juventus,03/01,0.11,0.05,10,5,,45,6.31,6.341,5.8,6.4,6.474,1.0,1.4,gol+quote,-0.193,27,27,46,2027-01-03T19:45:00Z,,,Media,3.3,"Pallino (1-10): senza bonus ~5.2 · con un gol (10%) ~9.7 · con un assist (5%) ~6.7.
 Voto giornalista + bonus: senza bonus ~6.0 · con un gol ~7.3 + 3 = 10.3 · con un assist ~6.7 + 1 = 7.7.
 Fortuna di stagione: non disponibile (modalità senza Understat).",,
-Mancini,Roma,D,True,vs Frosinone,02/01,0.04,0.09,4,8,27.0,68,6.37,6.298,6.2,6.34,6.257,2.74,1.32,gol+quote,0.511,67,16,16,2027-01-02T17:00:00Z,,,Media,5.0,"Pallino (1-10): senza bonus ~5.7 · con un gol (4%) ~10.0 · con un assist (8%) ~7.2.
+Mancini,Roma,D,True,vs Frosinone,02/01,0.04,0.09,4,8,26.0,68,6.37,6.294,6.2,6.33,6.257,2.76,1.36,gol+quote,0.501,67,16,17,2027-01-02T17:00:00Z,,,Media,5.0,"Pallino (1-10): senza bonus ~5.7 · con un gol (4%) ~10.0 · con un assist (8%) ~7.2.
 Voto giornalista + bonus: senza bonus ~6.0 · con un gol ~7.3 + 3 = 10.3 · con un assist ~6.7 + 1 = 7.7.
 Fortuna di stagione: non disponibile (modalità senza Understat).",,
-Bernabè,Parma,C,True,vs Napoli,03/01,0.08,0.06,8,6,,53,6.18,6.264,5.6,6.32,6.474,0.84,2.16,gol+quote,-0.543,13,19,68,2027-01-03T17:00:00Z,,,Media,3.9,"Pallino (1-10): senza bonus ~5.2 · con un gol (8%) ~9.7 · con un assist (6%) ~6.7.
+Badiashile,Napoli,D,True,@ Parma,03/01,0.05,0.07,5,7,43.0,30,6.45,6.366,6.3,6.32,6.257,2.18,0.84,gol+quote,0.549,68,19,13,2027-01-03T17:00:00Z,,,Media,2.2,"Pallino (1-10): senza bonus ~5.8 · con un gol (5%) ~10.0 · con un assist (7%) ~7.3.
 Voto giornalista + bonus: senza bonus ~6.0 · con un gol ~7.3 + 3 = 10.3 · con un assist ~6.7 + 1 = 7.7.
 Fortuna di stagione: non disponibile (modalità senza Understat).",,
-Badiashile,Napoli,D,True,@ Parma,03/01,0.05,0.07,5,7,43.0,30,6.45,6.364,6.3,6.31,6.257,2.16,0.84,gol+quote,0.543,68,19,13,2027-01-03T17:00:00Z,,,Media,2.2,"Pallino (1-10): senza bonus ~5.8 · con un gol (5%) ~10.0 · con un assist (7%) ~7.3.
+Bernabè,Parma,C,True,vs Napoli,03/01,0.08,0.06,8,6,,53,6.18,6.264,5.6,6.32,6.474,0.84,2.18,gol+quote,-0.549,13,19,68,2027-01-03T17:00:00Z,,,Media,3.9,"Pallino (1-10): senza bonus ~5.2 · con un gol (8%) ~9.7 · con un assist (6%) ~6.7.
 Voto giornalista + bonus: senza bonus ~6.0 · con un gol ~7.3 + 3 = 10.3 · con un assist ~6.7 + 1 = 7.7.
 Fortuna di stagione: non disponibile (modalità senza Understat).",,
-Gabbia,Milan,D,True,@ Monza,02/01,0.03,0.05,3,4,36.0,15,6.32,6.272,6.1,6.27,6.257,1.8,1.02,gol+quote,0.344,56,23,21,2027-01-02T19:45:00Z,,,Bassa,1.1,"Pallino (1-10): senza bonus ~5.8 · con un gol (3%) ~10.0 · con un assist (4%) ~7.3.
+Gabbia,Milan,D,True,@ Monza,02/01,0.03,0.05,3,4,37.0,15,6.33,6.274,6.1,6.27,6.257,1.78,1.0,gol+quote,0.346,56,23,21,2027-01-02T19:45:00Z,,,Bassa,1.1,"Pallino (1-10): senza bonus ~5.8 · con un gol (3%) ~10.0 · con un assist (4%) ~7.3.
 Voto giornalista + bonus: senza bonus ~6.0 · con un gol ~7.3 + 3 = 10.3 · con un assist ~6.7 + 1 = 7.7.
 Fortuna di stagione: non disponibile (modalità senza Understat).",,
 Lucumì,Juventus,D,True,@ Bologna,03/01,0.03,0.04,3,4,37.0,76,6.24,6.209,6.0,6.24,6.257,1.4,1.0,gol+quote,0.193,46,27,27,2027-01-03T19:45:00Z,,,Media,5.6,"Pallino (1-10): senza bonus ~5.7 · con un gol (3%) ~10.0 · con un assist (4%) ~7.2.
@@ -62,13 +62,13 @@ Fortuna di stagione: non disponibile (modalità senza Understat).",,
 Miranda J.,Bologna,D,True,vs Juventus,03/01,0.03,0.13,3,13,25.0,76,6.24,6.268,6.0,6.24,6.257,1.0,1.4,gol+quote,-0.193,27,27,46,2027-01-03T19:45:00Z,,,Media,5.6,"Pallino (1-10): senza bonus ~5.7 · con un assist (13%) ~7.2.
 Voto giornalista + bonus: senza bonus ~6.0 · con un assist ~6.7 + 1 = 7.7.
 Fortuna di stagione: non disponibile (modalità senza Understat).",,
-Diego Carlos,Parma,D,True,vs Napoli,03/01,0.03,0.04,3,4,12.0,45,6.03,6.114,5.7,6.16,6.257,0.84,2.16,gol+quote,-0.543,13,19,68,2027-01-03T17:00:00Z,,,Media,3.3,"Pallino (1-10): senza bonus ~5.6 · con un assist (4%) ~7.1.
+Diego Carlos,Parma,D,True,vs Napoli,03/01,0.03,0.04,3,4,11.0,45,6.03,6.113,5.7,6.15,6.257,0.84,2.18,gol+quote,-0.549,13,19,68,2027-01-03T17:00:00Z,,,Media,3.3,"Pallino (1-10): senza bonus ~5.6 · con un assist (4%) ~7.1.
 Voto giornalista + bonus: senza bonus ~6.0 · con un assist ~6.7 + 1 = 7.7.
 Fortuna di stagione: non disponibile (modalità senza Understat).",,
-Maignan,Milan,P,True,@ Monza,02/01,0.0,0.0,0,0,36.0,100,5.21,5.16,6.9,5.21,4.586,1.8,1.02,gol+quote,0.344,56,23,21,2027-01-02T19:45:00Z,,,Alta,6.7,"Pallino (1-10): senza bonus ~6.9.
+Maignan,Milan,P,True,@ Monza,02/01,0.0,0.0,0,0,37.0,100,5.24,5.184,7.0,5.24,4.586,1.78,1.0,gol+quote,0.346,56,23,21,2027-01-02T19:45:00Z,,,Alta,6.7,"Pallino (1-10): senza bonus ~6.9.
 Voto giornalista + bonus: senza bonus ~6.0.
 Fortuna di stagione: non calcolata per i portieri.",,
-Torriani,Milan,P,True,@ Monza,02/01,0.0,0.0,0,0,36.0,0,5.21,5.16,6.9,4.59,4.586,1.8,1.02,gol+quote,0.344,56,23,21,2027-01-02T19:45:00Z,,,Bassa,0.0,"Pallino (1-10): senza bonus ~6.9.
+Torriani,Milan,P,True,@ Monza,02/01,0.0,0.0,0,0,37.0,0,5.24,5.184,7.0,4.59,4.586,1.78,1.0,gol+quote,0.346,56,23,21,2027-01-02T19:45:00Z,,,Bassa,0.0,"Pallino (1-10): senza bonus ~6.9.
 Voto giornalista + bonus: senza bonus ~6.0.
 Fortuna di stagione: non calcolata per i portieri.",,nessuna presenza in stagione
 Falcone,Lecce,P,True,@ Como,03/01,0.0,0.0,0,0,8.0,100,3.44,3.538,4.3,3.44,4.586,0.82,2.48,gol+quote,-0.633,10,16,74,2027-01-03T14:00:00Z,,,Alta,6.7,"Pallino (1-10): senza bonus ~4.4.

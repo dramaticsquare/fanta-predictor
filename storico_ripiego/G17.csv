@@ -1,25 +1,25 @@
 Giocatore,Ruolo,Squadra,Avversario,FV_raw,Fantavoto,Titolare%,EV,Disp,Res
-Maignan,P,Milan,@ Monza,5.16,5.21,100,5.21,True,0.344
+Maignan,P,Milan,@ Monza,5.184,5.24,100,5.24,True,0.346
 Falcone,P,Lecce,@ Como,3.538,3.44,100,3.44,True,-0.633
-Torriani,P,Milan,@ Monza,5.16,5.21,0,4.59,True,0.344
-Mancini,D,Roma,vs Frosinone,6.298,6.37,68,6.34,True,0.511
+Torriani,P,Milan,@ Monza,5.184,5.24,0,4.59,True,0.346
+Mancini,D,Roma,vs Frosinone,6.294,6.37,68,6.33,True,0.501
 Ramon,D,Como,vs Lecce,6.781,6.88,91,6.82,True,0.633
 Lucumì,D,Juventus,@ Bologna,6.209,6.24,76,6.24,True,0.193
-Wesley,D,Roma,vs Frosinone,6.454,6.53,76,6.46,True,0.511
+Wesley,D,Roma,vs Frosinone,6.452,6.53,76,6.46,True,0.501
 Miranda J.,D,Bologna,vs Juventus,6.268,6.24,76,6.24,True,-0.193
-Diego Carlos,D,Parma,vs Napoli,6.114,6.03,45,6.16,True,-0.543
-Badiashile,D,Napoli,@ Parma,6.364,6.45,30,6.31,True,0.543
-Gabbia,D,Milan,@ Monza,6.272,6.32,15,6.27,True,0.344
+Diego Carlos,D,Parma,vs Napoli,6.113,6.03,45,6.15,True,-0.549
+Badiashile,D,Napoli,@ Parma,6.366,6.45,30,6.32,True,0.549
+Gabbia,D,Milan,@ Monza,6.274,6.33,15,6.27,True,0.346
 Conceicao,C,Juventus,@ Bologna,6.362,6.39,53,6.43,True,0.193
 Alajbegovic,C,Juventus,@ Bologna,6.366,6.39,76,6.41,True,0.193
-Cristante,C,Roma,vs Frosinone,6.448,6.52,76,6.51,True,0.511
-Lobotka,C,Napoli,@ Parma,6.603,6.68,61,6.6,True,0.543
-Pulisic,C,Milan,@ Monza,6.661,6.71,68,6.64,True,0.344
+Cristante,C,Roma,vs Frosinone,6.452,6.53,76,6.51,True,0.501
+Lobotka,C,Napoli,@ Parma,6.609,6.69,61,6.61,True,0.549
+Pulisic,C,Milan,@ Monza,6.652,6.7,68,6.63,True,0.346
 Liberali,C,Como,vs Lecce,6.645,6.74,38,6.57,True,0.633
-Bernabè,C,Parma,vs Napoli,6.264,6.18,53,6.32,True,-0.543
+Bernabè,C,Parma,vs Napoli,6.264,6.18,53,6.32,True,-0.549
 Orsolini,C,Bologna,vs Juventus,6.341,6.31,45,6.4,False,-0.193
 Laurientè,A,Sassuolo,@ Inter Milan,6.537,6.43,91,6.48,True,-0.686
-Hojlund,A,Napoli,@ Parma,7.257,7.34,83,7.27,True,0.543
+Hojlund,A,Napoli,@ Parma,7.269,7.35,83,7.28,True,0.549
 De Ketelaere,A,Atalanta,@ Udinese,6.895,6.92,91,6.92,True,0.167
 Maldini,A,Cagliari,vs Genoa,7.014,7.02,91,7.01,True,0.01
 Stulic,A,Lecce,@ Como,6.501,6.41,61,6.61,True,-0.633
