@@ -1,26 +1,26 @@
 Giocatore,Ruolo,Squadra,Avversario,FV_raw,Fantavoto,Titolare%,EV,Disp,Res
-Maignan,P,Milan,@ Monza,5.16,5.21,100,5.21,True,0.344
-Falcone,P,Lecce,@ Como,3.496,3.4,100,3.4,True,-0.658
-Torriani,P,Milan,@ Monza,5.16,5.21,0,4.59,True,0.344
+Maignan,P,Milan,@ Monza,5.136,5.19,100,5.19,True,0.335
+Falcone,P,Lecce,@ Como,3.475,3.38,100,3.38,True,-0.662
+Torriani,P,Milan,@ Monza,5.136,5.19,0,4.59,True,0.335
 Mancini,D,Roma,vs Frosinone,6.289,6.36,68,6.33,True,0.487
-Ramon,D,Como,vs Lecce,6.8,6.9,91,6.84,True,0.658
-Lucumì,D,Juventus,@ Bologna,6.218,6.25,76,6.25,True,0.229
+Ramon,D,Como,vs Lecce,6.805,6.9,91,6.85,True,0.662
+Lucumì,D,Juventus,@ Bologna,6.222,6.26,76,6.26,True,0.239
 Wesley,D,Roma,vs Frosinone,6.447,6.52,76,6.46,True,0.487
-Miranda J.,D,Bologna,vs Juventus,6.256,6.22,76,6.23,True,-0.229
+Miranda J.,D,Bologna,vs Juventus,6.252,6.22,76,6.23,True,-0.239
 Diego Carlos,D,Parma,vs Napoli,6.114,6.03,45,6.16,True,-0.543
 Badiashile,D,Napoli,@ Parma,6.364,6.45,30,6.31,True,0.543
-Gabbia,D,Milan,@ Monza,6.272,6.32,15,6.27,True,0.344
-Conceicao,C,Juventus,@ Bologna,6.38,6.41,53,6.44,True,0.229
-Alajbegovic,C,Juventus,@ Bologna,6.384,6.42,76,6.43,True,0.229
+Gabbia,D,Milan,@ Monza,6.269,6.32,15,6.27,True,0.335
+Conceicao,C,Juventus,@ Bologna,6.38,6.42,53,6.44,True,0.239
+Alajbegovic,C,Juventus,@ Bologna,6.384,6.42,76,6.43,True,0.239
 Cristante,C,Roma,vs Frosinone,6.452,6.52,76,6.51,True,0.487
 Lobotka,C,Napoli,@ Parma,6.603,6.68,61,6.6,True,0.543
-Pulisic,C,Milan,@ Monza,6.661,6.71,68,6.64,True,0.344
-Liberali,C,Como,vs Lecce,6.656,6.75,38,6.58,True,0.658
+Pulisic,C,Milan,@ Monza,6.661,6.71,68,6.64,True,0.335
+Liberali,C,Como,vs Lecce,6.661,6.76,38,6.58,True,0.662
 Bernabè,C,Parma,vs Napoli,6.264,6.18,53,6.32,True,-0.543
-Orsolini,C,Bologna,vs Juventus,6.334,6.3,45,6.39,False,-0.229
-Laurientè,A,Sassuolo,@ Inter Milan,6.537,6.43,91,6.48,True,-0.682
+Orsolini,C,Bologna,vs Juventus,6.326,6.29,45,6.39,False,-0.239
+Laurientè,A,Sassuolo,@ Inter Milan,6.55,6.45,91,6.49,True,-0.684
 Hojlund,A,Napoli,@ Parma,7.257,7.34,83,7.27,True,0.543
-De Ketelaere,A,Atalanta,@ Udinese,6.895,6.92,91,6.92,True,0.167
+De Ketelaere,A,Atalanta,@ Udinese,6.906,6.93,91,6.93,True,0.175
 Maldini,A,Cagliari,vs Genoa,7.014,7.02,91,7.01,True,0.01
-Stulic,A,Lecce,@ Como,6.476,6.38,61,6.59,True,-0.658
-Yildiz,A,Juventus,@ Bologna,6.583,6.62,8,6.9,False,0.229
+Stulic,A,Lecce,@ Como,6.476,6.38,61,6.59,True,-0.662
+Yildiz,A,Juventus,@ Bologna,6.583,6.62,8,6.9,False,0.239
